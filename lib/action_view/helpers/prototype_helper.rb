@@ -1,3 +1,5 @@
+# frozen_string_literal: false
+
 require 'set'
 require 'active_support/json'
 require 'active_support/core_ext/object/blank'
